@@ -1,5 +1,3 @@
-# AIDE - Summer Research Report #1
-
 <!--- Add your names, netids, and the date you wrote this!--->
 
 In this report, quoted lines give a more detailed description of how the components work in the background.
