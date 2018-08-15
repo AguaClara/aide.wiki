@@ -40,6 +40,8 @@
 
 *Written by: Anishka Singh (as2643), Emma Sung (hs699), Gabby Peralta (gp275), Oliver Leung (oal22).*
 
+*Drafts: [1st](https://github.com/AguaClara/aide/wiki/Summer-2018-Report-1st-Draft) and [2nd](https://github.com/AguaClara/aide/wiki/Summer-2018-Report-2nd-Draft)*
+
 In this report, quoted lines give a more detailed description of how the components work in the background.
 > Skip over them if you only want to read a high-level explanation of the modules.
 

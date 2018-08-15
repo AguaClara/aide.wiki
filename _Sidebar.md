@@ -8,6 +8,9 @@
   </summary>
   <ul>
     <li>
+      <a href="https://github.com/AguaClara/aide/wiki/NEGSWS-2018-Abstract">NEGSWS 2018 Abstract</a>
     </li>
+    <li>
+      <a href="https://github.com/AguaClara/aide/wiki/Summer-2018-Final-Report">Final Report</a>
   </ul>
 </details>
