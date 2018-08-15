@@ -2,6 +2,8 @@
 
 <a href="https://github.com/AguaClara/aide/wiki">Home</a>
 
+<a href="https://github.com/AguaClara/aide/wiki/Making-our-code-more-readable">Making our code more readable</a>
+
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aide/wiki/Summer-2018-Reports">Summer 2018 Reports</a>
