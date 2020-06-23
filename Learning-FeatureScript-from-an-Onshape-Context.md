@@ -1,8 +1,4 @@
-#
-
-As the intersection of Onshape CAD and FeatureScript code has grown for the AIDE team, so has the necessity for greater understanding between the two frameworks. But while it's comparatively easier for programmers to learn to CAD, as it's more visually-oriented, learning to program in a less traditional environment such as Onshape can be understandably daunting.
-
-The purpose of this guide is to help those who are experienced in the CAD side of Onshape efficiently gain a lean understanding of FeatureScript. It's not meant to be a full tutorial on every aspect of FeatureScript, nor is it meant to teach how to program Feature Types from the ground up. Rather, CAD-ers will be able to quickly learn just enough about FeatureScript for it to greatly augment their abilities in CAD and integrate it better with FeatureScript.
+As the intersection of Onshape CAD and FeatureScript code has grown for the AIDE team, so has the necessity for greater understanding between the two frameworks. The purpose of this guide is to help those who are experienced in the CAD side of Onshape efficiently gain a lean understanding of FeatureScript. It's not meant to be a full tutorial on every aspect of FeatureScript, nor is it meant to teach how to program Feature Types from the ground up. Rather, CAD-ers will be able to quickly learn just enough about FeatureScript for it to greatly augment their abilities in CAD and integrate it better with FeatureScript.
 
 > FeatureScript is more precisely a part of the entire Onshape platform. From here on out, **Onshape** refers to the CAD-ing aspects of the Onshape platform that exists in Part Studios and Assemblies, and **FS** refers to FeatureScript code and Feature Types that exist in Feature Studios.
 
@@ -17,7 +13,7 @@ In Onshape, there are two main categories of building blocks that can interact w
 
 If you've ever used an Onshape Part Studio (**PS**), you've likely added a Feature to that Part Studio. Onshape provides many built-in Feature Types, like Extrude and Fillet, that usually affect the geometry within a PS.
 
-Each Feature in a Part Studio can be thought of as an instance of a Feature Type (**FT**). For example, a part studio with the Features "Extrude 1", "Extrude 2", and "Extrude 3" has three instances of the Extrude FT.
+Each Feature in a Part Studio can be thought of as an instance of a Feature Type (**FT**). For example, a part studio with the Features "Extrude 1", "Extrude 2", and "Extrude 3" has three instances of the Extrude FT. In fact, all of these FT's are written directly in FS - take a look at the [FS source code for the Extrude FT](https://cad.onshape.com/documents/12312312345abcabcabcdeff/w/a855e4161c814f2e9ab3698a/e/aff9bec3150a48098a8184ac).
 
 Features are the only way in which you can get FS to interact with Onshape. You can program custom FT's within a Feature Studio, and then import that FT into whatever PS you want to work with. FT's can do all of the functionality that you get with PS's, and then some.
 
@@ -66,12 +62,12 @@ There are two different ways to make variables accessible from within a Part Stu
 
 Suppose that you have an existing Part Studio with geometry in it, and you want to bring in some variables or calculations that are in a custom Feature. In your custom FT, you can do this with one of two functions:
 
-1. `setVariable(context, name, value)` sets an existing configuration variable or creates a new one with the provided `name` and `value`. Note that this does not create a new Feature within the PS, and is meant to interact with the configuration variables in the top left of the PS.
-2. `assignVariable(context, id, definition)` creates a Configuration Variable Feature in the PS with a `name` and `value` provided in the `definition` map. Note how its parameters match the given parameters when you create a FT. This function is meant for cases where the variable doesn't already exist in the Part Studio.
+1. `setVariable(context, name, value)` sets an existing variable or creates a new one with the provided `name` and `value`. Note that this does not create a new Feature within the PS, and is meant to interact with the variables in the top left of the PS.
+2. `assignVariable(context, id, definition)` creates a Variable Feature in the PS with a `name` and `value` provided in the `definition` map. Note how its parameters match the given parameters when you create a FT. This function is meant for cases where the variable doesn't already exist in the Part Studio.
 
 #### Part Studio in Feature
 
-One of the more amazing aspects of FS is the ability to import and interact with a PS directly in the code. Combined with Ethan's SuperDerive FT, you can SuperDerive (**SD**) another PS from inside of your custom FT. The way to do this is much more complex than the above `setVariable` or `assignVariable` functions.
+One of the more amazing aspects of FS is the ability to import and interact with a PS directly in the code. Combined with SuperDerive FT, you can SuperDerive (**SD**) another PS from inside of your custom FT. The way to do this is much more complex than the above `setVariable` or `assignVariable` functions.
 
 ```javascript
 SD::superDerive(context, id, {
