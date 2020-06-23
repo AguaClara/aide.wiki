@@ -1,4 +1,4 @@
-# Learning FeatureScript from an Onshape Context
+#
 
 As the intersection of Onshape CAD and FeatureScript code has grown for the AIDE team, so has the necessity for greater understanding between the two frameworks. But while it's comparatively easier for programmers to learn to CAD, as it's more visually-oriented, learning to program in a less traditional environment such as Onshape can be understandably daunting.
 
