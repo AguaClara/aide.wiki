@@ -1,10 +1,15 @@
 # Table of Contents
 
-[Home]
+[[Home]]
 
-<a href="https://github.com/AguaClara/aide/wiki">Home</a>
+[[3-Level-Component-Design]]
+* [[Hydraulic Design Function]]
+* [[Design Part Studio]]
+* [[Build Feature]]
+* [Expert Inputs]]
+* [[Plant Layout]]
 
-<a href="https://github.com/AguaClara/aide/wiki/Making-our-code-more-readable">Making our code more readable</a>
+[[Making our code more readable|Making-our-code-more-readable]]
 
 <details>
   <summary>
