@@ -6,7 +6,7 @@
 * [[Hydraulic Design Function]]
 * [[Design Part Studio]]
 * [[Build Feature]]
-* [Expert Inputs]]
+* [[Expert Inputs]]
 * [[Plant Layout]]
 
 [[Making our code more readable|Making-our-code-more-readable]]
