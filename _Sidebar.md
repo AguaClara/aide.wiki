@@ -1,4 +1,6 @@
-<h1>Table of Contents</h1>
+# Table of Contents
+
+[Home]
 
 <a href="https://github.com/AguaClara/aide/wiki">Home</a>
 
