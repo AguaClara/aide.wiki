@@ -1,6 +1,8 @@
 # Introduction
 
-The 3 Level Component Design is our method for creating intelligent engineered components. Each component is self-designing given the required inputs. These components can be assembled into a more complex system and can derive their inputs from higher level components. This intelligent component design process enables fully modular design with each  
+The 3 Level Component Design is our method for creating intelligent engineered components. Each component is self-designing given the required inputs. These components can be assembled into a more complex system and can derive their inputs from higher level components. This intelligent component design process enables fully modular design.
+
+Key Concept - that you can create a Feature that uses a Part Studio to design and place a component into . 
 
 ## Current documentation
 * [AIDE Design a Unit Process](https://docs.google.com/presentation/d/1IN7FrOn898iQvagyljx975tX94lk1ey6PZFZoLCnCSc/edit?usp=sharing) provides an overview.
@@ -10,7 +12,15 @@ The 3 Level Component Design is our method for creating intelligent engineered c
 
 ## Modular Design Example
 
-The goal is to create a simple multilevel design that illustrates how the 3 Level Component Design can be used to create an integrated design. 
+### Goals
+
+* Create a simple multilevel design that illustrates how the 3 Level Component Design can be used to create an integrated design. 
+* Develop good code/cad techniques in a very simple system
+* Learn how multiple layer systems can be assembled
+* Develop an inlet water level datum that is used to ensure that components are placed at the correct elevation
+* Start a lessons learned and best practices guide for this design process
+
+
 
 Design a minimal water treatment plant that receives water from a mountain stream, passes it through an entrance tank with an LFOM and into a storage tank.
 
