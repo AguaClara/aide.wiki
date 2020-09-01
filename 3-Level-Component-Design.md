@@ -12,7 +12,7 @@ The 3 Level Component Design is our method for creating intelligent engineered c
 
 The goal is to create a simple multilevel design that illustrates how the 3 Level Component Design can be used to create an integrated design. 
 
-Design a minimal water treatment plant that receives water from a mountain stream, passes it through an entrance tank, an LFOM and into a storage tank.
+Design a minimal water treatment plant that receives water from a mountain stream, passes it through an entrance tank with an LFOM and into a storage tank.
 
 Design a simple Entrance Tank that receives water from an inlet pipe that will deliver 20 L/s of water from a stream that is located 100 m from the plant at an elevation 5 m above the maximum water level in the entrance tank, an LFOM designed for 20 L/s and that dumps the water into a storage tank. The storage tank is designed to have a maximum water depth of 2 m. The tank is square in plan view. The storage time in the tank is 1 hr at the design flow rate.
 
