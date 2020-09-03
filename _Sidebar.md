@@ -1,8 +1,11 @@
 # Table of Contents
 
 [[Home]]
+
 [[File structure]]
+
 [[Best Practices]]
+
 [[3-Level-Component-Design]]
 * [[Hydraulic Design Function]]
 * [[Design Part Studio]]
