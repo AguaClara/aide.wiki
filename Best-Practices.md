@@ -11,7 +11,9 @@ Use robust geometry identifiers (when you select one thing and change the config
 * If someone is working on something in a particular feature (some aspect of the plant), then start your own branch from the latest version and merge it in at the end. This is ideal but not sure how well that will work. 
 * This works better if you put a branch on one feature (i.e. LFOM in its own file rather than LFOM in a file with the rest of the plant). 
 * Your improvement should be focused on one component (i.e. start with a working version of the LFOM then make changes on the branch, and invite others doing the same work to make changes. Then when it is working, merge it back in),
-
+## units
+Don't strip the units from numbers unless it is imperative. In that case make sure that the units were what you were expecting before removing them. We need to understand if Onshape always stores the numbers with the units as standard MKS.
+Don't attach units randomly. There shouldn't be any need to attach units to variables.
 ## Imports
 * All external imports should be `export import`ed in [here](https://cad.onshape.com/documents/ea1c0fef91272adff0cc4b41/w/65efb40b6df7b9206b2a10b5/e/35555241b5dd1c028e6eaa79) so that when we change the version of an external library we are depending on, we only need to change the import in our code base once, rather than in every module.
 * Standard imports should go in the standard imports module.
