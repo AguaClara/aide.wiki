@@ -2,6 +2,8 @@
 
 [[Home]]
 
+[[FAQ]]
+
 [[File structure]]
 
 [[Execution order]]
