@@ -1,3 +1,4 @@
+Always use simple imports to use other code. Don't do export import or newname::import to create new namespaces.
 
 If the “thing” doesn’t change as very often, then it should be pulled out into its own document. Things that do change often should stay in the large doc. This matches typical project development.
 
