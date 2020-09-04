@@ -12,6 +12,11 @@ Use robust geometry identifiers (when you select one thing and change the config
 * This works better if you put a branch on one feature (i.e. LFOM in its own file rather than LFOM in a file with the rest of the plant). 
 * Your improvement should be focused on one component (i.e. start with a working version of the LFOM then make changes on the branch, and invite others doing the same work to make changes. Then when it is working, merge it back in),
 
+## Imports
+* All external imports should be `export import`ed in [here](https://cad.onshape.com/documents/ea1c0fef91272adff0cc4b41/w/65efb40b6df7b9206b2a10b5/e/35555241b5dd1c028e6eaa79) so that when we change the version of an external library we are depending on, we only need to change the import in our code base once, rather than in every module.
+* Standard imports should go in the standard imports module.
+
+
 How do you decide when to break a component into a separate file?
 * This is up to us to weigh performance costs vs ease of use. For example, it can be really frustrating to have documents for every minor aspect of the plant (pipe tee vs pipe coupling, etc). That would have its own cost of being slow to reference so many different documents. 
 * Good rule of thumb: “you’ll know when it is too heavy because your performance will slow”. That is the guiding principle for when to move it out.
