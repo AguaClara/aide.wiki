@@ -1,0 +1,1 @@
+We need an explanation of execution order and hence where the definitions created in imported code can be used within a Part Studio. This is of particular interest in learning how units work.
