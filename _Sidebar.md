@@ -4,6 +4,8 @@
 
 [[FAQ]]
 
+[[Fall 2020 Cheat Sheet]]
+
 [[File structure]]
 
 [[Execution order]]
