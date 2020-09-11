@@ -11,7 +11,7 @@ Even though email is listed below, Slack is the easiest way to reach everyone. W
    * Expertise: All of AguaClara
    * Email: [mwebershirk@aguaclarareach.org](mailto:mwebershirk@aguaclarareach.org)
 - Ethan: Onshape Employee, ACR Volunteer
-   * Expertise: Project architecture and Onshape
+   * Expertise: Project architecture, Onshape, and FeatureScript
    * Email: [ethan.keller@gmail.com](mailto:ethan.keller@gmail.com)
 - Matt: ACR Volunteer
    * Expertise: Onshape
