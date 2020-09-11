@@ -2,16 +2,16 @@
 Even though email is listed below, Slack is the easiest way to reach everyone. When a question comes up, feel free to look for an expert in that area and reach out to them directly. If needed, you can ask Oliver or Fletcher and they can organize a meeting with said expert.
 
 - Oliver: Research Advisor
-   * Expertise: FeatureScript, general AIDE information
+   * Expertise: FeatureScript, Git and general programming, general AIDE information
    * Email: [oal22@cornell.edu](mailto:oal22@cornell.edu)
 - Fletcher: ACR Project Manager
-   * Expertise: Python (hopefully all of AIDE soon)
+   * Expertise: Python (hopefully all of AIDE soon), Git and general programming
    * Email: [fchapin@aguaclarareach.org](mailto:fchapin@aguaclarareach.org)
 - Monroe: ACR Board Member
    * Expertise: All of AguaClara
    * Email: [mwebershirk@aguaclarareach.org](mailto:mwebershirk@aguaclarareach.org)
 - Ethan: Onshape Employee, ACR Volunteer
-   * Expertise: Project architecture, Onshape, and FeatureScript
+   * Expertise: Project architecture, Onshape, FeatureScript, Git general programming
    * Email: [ethan.keller@gmail.com](mailto:ethan.keller@gmail.com)
 - Matt: ACR Volunteer
    * Expertise: Onshape
