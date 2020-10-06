@@ -1,10 +1,5 @@
-Always use simple imports to use other code. Don't do export import or newname::import to create new namespaces.
 
-If the “thing” doesn’t change as very often, then it should be pulled out into its own document. Things that do change often should stay in the large doc. This matches typical project development.
-
-Never replicate code or parts. Always link to the original. If the same type of component is needed multiple times (a tank for example) then create a 3 level design of a tank that can be used over and over again.
-
-If we have separate documents, we can better enforce variable naming schema that will change less often. If they do change, then can also easily find exactly where that changed.
+Never replicate code or parts. Always link to the original. If the same type of component is needed multiple times (a tank for example) then create a design of a tank that can be used over and over again.
 
 Use robust geometry identifiers (when you select one thing and change the configuration, keep the identifier the same)
 
